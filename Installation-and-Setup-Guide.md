@@ -9,7 +9,9 @@ The following sections outline how to get the addon installed, licensed, and aut
 2. Find your Windower 4 installation folder. This will typically be `C:\Program Files (x86)\Windower4` or `C:\Windower4`, but you may have chosen a custom path outside of these options.
 3. Within the `Windower4` folder from #2 above, you will find an `addons` subfolder. Extract your recently downloaded _XIChat.zip_ file **directly** into the `addons` folder. 
 
-You'll know the installation was done correctly if you see a Lua file at `Windower4/addons/XIChat/XIChat.lua`.
+You'll know the installation was done correctly if you see a Lua file at:
+
+- `Windower4/addons/XIChat/XIChat.lua`
 
 These steps should be repeated for any addon updates in the future.
 

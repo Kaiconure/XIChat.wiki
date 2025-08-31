@@ -11,7 +11,9 @@ The following sections outline how to get the addon installed, licensed, and aut
 
 You'll know the installation was done correctly if you see a Lua file at `Windower4/addons/XIChat/XIChat.lua`.
 
-_Note: The above steps can be repeated for addon updates in the future._
+These steps should be repeated for any addon updates in the future.
+
+> **Important** When performing future addon updates, please ignore any warnings about being unable to overwrite a .DLL file. This file can be safely skipped, and older versions will be automatically cleaned up later.
 
 ## License Installation
 

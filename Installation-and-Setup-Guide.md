@@ -43,5 +43,30 @@ From now on, XIChat will be loaded automatically shortly after you agree to term
 
 If you are _already_ playing the game at this point, you can manually load the addon for now by typing `//lua r xichat` into the FFXI chat window. Note that Windower commands typed into the game itself need the leading slash characters (`//`) whereas commands typed into scripts, the Windower console, or init.txt do not.
 
+## Personal Message Filters
+XIChat 1.2.0 introduced the concept of _personal messages_. These are non-linkshell messages which can trigger notifications to you specifically. XIChat 1.2.1 then introduced an exclusion list, allowing you to suppress specific types of messages from sending alerts. This could be done for any number of reasons, but some examples include:
 
+- There are notification types you don't care about. Who cares if I get examined, anyway?
+- Certain messages have become too spammy (getting bot slapped, etc.)
+- Multiboxers probably don't want multiple copies of the same message being delivered (several toons in a party, etc.)
 
+Filters are added under your specific toon's personal configuration within your license file, in a JSON array named `exclude`. For example, the following would exclude party and emote notifications for Kaladin on the Alexander server:
+
+```
+"personal": {
+  "Kaladin@Alexander": {
+    "api_key": "Kaladin-ABCDEFOMGWTFLOL",
+    "exclude": ["party", "emote"]
+  }
+}
+```
+
+Valid filter types are as follows:
+
+- `emote`
+- `examine`
+- `party`
+- `tell`
+- `zone`
+
+More options may become available in the future as the overall message types supported by XIChat grows.

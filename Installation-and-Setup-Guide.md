@@ -7,7 +7,7 @@ The following sections outline how to get the addon installed, licensed, and aut
 
 1. Download the _XIChat-X.Y.Z.zip_ file from the latest release on our [Releases](https://github.com/Kaiconure/XIChat/releases) page. You'll find it in the _Assets_ section after the release notes.
 2. Find your Windower 4 installation folder. This will typically be `C:\Program Files (x86)\Windower4` or `C:\Windower4`, but you may have chosen a custom path outside of these options.
-3. Within the `Windower4` folder from #2 above, you will find an `addons` subfolder. Extract your recently downloaded _XIChat.zip_ file **directly** into the `addons` folder. 
+3. Within the `Windower4` folder from #2 above, you will find an `addons` subfolder. Extract your recently downloaded XIChat ZIP file **directly** into the `addons` folder. 
 4. If you've already got your license installed, you can run `//lua r xichat` in the FFXI chat window to reload XIChat. Otherwise, continue following the instructions in this wiki.
 
 These steps should be repeated for any addon updates in the future.

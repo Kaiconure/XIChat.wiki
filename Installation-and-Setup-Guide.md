@@ -63,10 +63,11 @@ Filters are added under your specific toon's personal configuration within your 
 
 Valid filter types are as follows:
 
-- `emote`
-- `examine`
-- `party`
-- `tell`
-- `zone`
+- `defeat` - KO and recovery from KO.
+- `emote` - Anyone in your party receives an emote.
+- `examine` - You have been examined (/check).
+- `party` - A message has been sent to your party chat.
+- `tell` - You've sent or received a tell.
+- `zone` - You have changed zones or entered your mog house.
 
 More options may become available in the future as the overall message types supported by XIChat grows.

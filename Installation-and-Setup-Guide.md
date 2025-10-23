@@ -71,3 +71,20 @@ Valid filter types are as follows:
 - `zone` - You have changed zones or entered your mog house.
 
 More options may become available in the future as the overall message types supported by XIChat grows.
+
+## Ignore List
+XIChat 1.2.4 added the ability to put senders (for tells, it's techincally both senders _and_ recipients) onto a notifications ignore list. These are people whose interactions should _not_ result in external notifications. Maybe you want tells, but not from that one really chatty person from LS. Or maybe you want to see emotes, but not from that specific bot slapper who doesn't like how you cleave.
+
+Ignore list entries are added under your specific toon's personal configuration within your license file, in a JSON array named `ignore_from`. For example, the following would suppress messaging from _Amaram_ and _Sadeas_ for our Kaladin toon:
+
+```
+"personal": {
+  "Kaladin@Alexander": {
+    "api_key": "Kaladin-ABCDEFOMGWTFLOL",
+    "exclude": ["party"],
+    "ignore_from": ["Amaram", "Sadeas"]
+  }
+}
+```
+
+It's as simple as that. As shown in the above example, this works perfectly well with the general message type exclusion filters discussed above.

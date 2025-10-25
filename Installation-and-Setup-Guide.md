@@ -34,7 +34,7 @@ At this point, you'll be running with your new license file. Appropriate linkshe
 ## Load XIChat Automatically
 Once you're fully configured and licensed, you'll probably want to have XIChat load automatically when you start FFXI. To do so, you'd just add the load command to your Windower4 init.txt file.
 
-1. Identify your Windower4 addon folder.
+1. Identify your Windower folder, and click in to the `scripts` sub folder.
 2. Find the `init.txt` file, and open it in your favorite text editor. Visual Studio Code, Notepad++, or plain old Notepad will suffice. Don't use a rich text editor like Microsoft Word, as it will likely corrupt the file in an attempt to format its layout.
 3. Jump down to the bottom of the file, and add a new line with the following text: `lua load xichat`
 4. Save and close the file.
